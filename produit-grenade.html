@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="style/style.css">
   <link rel="stylesheet" href="style/catalogue.css">
   <link rel="stylesheet" href="style/page_produit.css">
-  <link rel="stylesheet" href="styles.css?v=contact">
+  <link rel="stylesheet" href="styles.css?v=origine">
   <script src="produit.js" defer></script>
 </head>
 <body>
@@ -19,8 +19,8 @@
   <header>
     <div class="header-container">
       <a class="logo" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
-      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="a-propos.html">À propos de nous</a><a href="contact.html">Contact</a></nav>
-      <div class="header-right"><span class="bonjour">Bonjour</span><button class="cart demo-button" type="button" aria-label="Panier" disabled>🛒 <span>0</span></button><button class="btn-deconnexion demo-button" type="button" disabled>Déconnexion</button></div>
+      <nav aria-label="Navigation principale"><a href="catalogue.html">Accueil</a><a href="a-propos.html">À propos de nous</a><a href="contact.html">Contact</a></nav>
+      <div class="header-right"><span class="bonjour">Bonjour</span><a class="cart" href="panier.html" aria-label="Panier">🛒 <span id="nombre-panier">0</span></a><a class="btn-deconnexion" href="index.html">Déconnexion</a></div>
     </div>
   </header>
 
@@ -32,19 +32,16 @@
   <section class="suggestions"><h2>Craquez aussi pour</h2><div class="category-grid"><article class="carte-produit rose">
   <a href="produit-goji.html" class="lien-produit"><img src="img/vrai_image/goji.png" alt="" loading="lazy"><h3>Goji</h3></a>
   <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
-  <a href="produit-goji.html" class="product-action">Voir le produit</a>
   <button class="ajout-panier demo-button" type="button" disabled>Ajouter au panier</button>
 </article>
 <article class="carte-produit rose">
   <a href="produit-kaki.html" class="lien-produit"><img src="img/vrai_image/kaki.png" alt="" loading="lazy"><h3>Kaki</h3></a>
   <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
-  <a href="produit-kaki.html" class="product-action">Voir le produit</a>
   <button class="ajout-panier demo-button" type="button" disabled>Ajouter au panier</button>
 </article>
 <article class="carte-produit rose">
   <a href="produit-pitaya.html" class="lien-produit"><img src="img/vrai_image/pitaya.png" alt="" loading="lazy"><h3>Pitaya</h3></a>
   <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
-  <a href="produit-pitaya.html" class="product-action">Voir le produit</a>
   <button class="ajout-panier demo-button" type="button" disabled>Ajouter au panier</button>
 </article></div></section>
 </main>

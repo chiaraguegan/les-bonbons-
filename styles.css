@@ -99,3 +99,15 @@ button.cart { background: transparent; }
   .reseau-box img { width: 75px; height: 85px; }
   .footer-reseaux { gap: 22px; }
 }
+
+.page-categorie .catalog-title { text-align: left; }
+.page-categorie details:not([open]) .menu-tri { display: none; }
+.page-categorie .menu-tri { position: static; }
+.banniere-defilement .produits-defilement { padding-inline: 32px; }
+@media (max-width: 600px) {
+  .page-categorie, .page-panier { padding: 24px 16px; }
+  .page-categorie .produits-categorie { gap: 12px; }
+  .page-categorie .carte-produit { width: calc(50% - 6px); min-height: 0; }
+  .page-categorie .tri { margin-inline: 0; }
+  .page-panier .bloc-panier { width: 100%; }
+}

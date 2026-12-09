@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Les Bon-bons, démonstration de la boutique de confiseries réalisée en BUT MMI.">
+  <title>Connexion · Les Bon-bons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/page_connexion.css">
+  <link rel="stylesheet" href="styles.css?v=origine">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <div class="header-container">
+      <a class="logo" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
+      <nav aria-label="Navigation principale"><a href="catalogue.html">Accueil</a><a href="a-propos.html">À propos de nous</a><a href="contact.html">Contact</a></nav>
+      <div class="header-right"><span class="bonjour">Bonjour</span><a class="cart" href="panier.html" aria-label="Panier">🛒 <span id="nombre-panier">0</span></a><a class="btn-deconnexion" href="connexion.html">Connexion</a></div>
+    </div>
+  </header>
+
+<main id="contenu" class="page-connexion">
+
+    <img src="img/vrai_image/gauche.png" alt="gauche" class="image-gauche">
+    <img src="img/vrai_image/droite.png" alt="droite" class="image-droite">
+
+    <section class="bloc-connexion"><h1 class="visually-hidden">Connexion</h1>
+
+        <div class="form-connexion"> <!--- envoyer avec post -->
+
+            <div class="choix-role">
+
+                <label>
+                    <input disabled type="radio" name="role" value="admin" required>
+                    Admin
+                </label>
+
+                <label>
+                    <input disabled type="radio" name="role" value="gerant">
+                    Gérant
+                </label>
+
+                <label>
+                    <input disabled type="radio" name="role" value="client">
+                    Client
+                </label>
+
+            </div>
+
+            <label>Nom</label>
+            <input disabled type="text" name="nom" required>
+
+            <label>Prénom</label>
+            <input disabled type="text" name="prenom" required>
+
+            <label>Email</label>
+            <input disabled type="email" name="email" required>
+
+            <p>Connexion indisponible dans cette démonstration.</p> <!-- si tous va bien vide sinon introuvable -->
+
+            <div class="bouton-valider">
+                <button type="button" disabled>Valider</button>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+  <footer>
+
+    <div class="footer-container">
+
+        <div class="footer-colonne">
+            <h3>Boutique</h3>
+            <a href="index.html#boutiques">Régions</a>
+            <a href="index.html#boutiques">Ville</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>À propos de nous</h3>
+            <a href="a-propos.html">Notre histoire</a>
+            <a href="a-propos.html#valeurs">Nos valeurs</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>Mentions légales</h3>
+            <span aria-disabled="true">Politique de confidentialité</span>
+            <span aria-disabled="true">Politique de cookies</span>
+        </div>
+
+    </div>
+
+    <div class="footer-reseaux">
+
+        <span aria-disabled="true"><img src="img/vrai_image/instagram.png" alt="Instagram"></span>
+        <span aria-disabled="true"><img src="img/vrai_image/facebook.png" alt="Facebook"></span>
+        <span aria-disabled="true"><img src="img/vrai_image/tiktok.png" alt="TikTok"></span>
+        <span aria-disabled="true"><img src="img/vrai_image/twitter.png" alt="Twitter"></span>
+
+    </div>
+
+</footer>
+</body>
+</html>
