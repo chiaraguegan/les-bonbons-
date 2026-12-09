@@ -9,8 +9,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/catalogue.css">
   <link rel="stylesheet" href="style/page_produit.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=boutons">
+  <script src="produit.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -18,29 +20,32 @@
     <div class="header-container">
       <a class="logo" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
       <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="a-propos.html">À propos de nous</a><a href="contact.html">Contact</a></nav>
-      <div class="header-right"><span class="bonjour">Bonjour</span><a class="btn-deconnexion" href="catalogue.html">Voir le catalogue</a></div>
+      <div class="header-right"><span class="bonjour">Bonjour</span><button class="cart demo-button" type="button" aria-label="Panier" disabled>🛒 <span>0</span></button><button class="btn-deconnexion demo-button" type="button" disabled>Déconnexion</button></div>
     </div>
   </header>
 
 <main id="contenu" class="page-produit">
   <p class="breadcrumb"><a href="catalogue.html">Catalogue</a> / <a href="fruits-du-verger.html">Fruits du Verger</a></p>
   <section class="bloc-produit bleu"><div class="image-produit"><img src="img/vrai_image/raisin.png" alt="Raisin"></div>
-  <div class="infos-produit"><h1>Raisin</h1><p>Aux saveurs de fruits locaux, cultivés avec soin.</p><p class="prix">17,99 €</p>
+  <div class="infos-produit"><h1>Raisin</h1><p>Aux saveurs de fruits locaux, cultivés avec soin.</p><div class="ligne-achat"><button id="moins" type="button" aria-label="Diminuer la quantité">−</button><output id="quantite" aria-label="Quantité">1</output><button id="plus" type="button" aria-label="Augmenter la quantité">+</button><p class="prix">17,99 €</p><button id="valider" class="demo-button" type="button" disabled>Valider</button></div>
   <a class="action" href="fruits-du-verger.html">Voir la catégorie</a></div></section>
   <section class="suggestions"><h2>Craquez aussi pour</h2><div class="category-grid"><article class="carte-produit bleu">
   <a href="produit-figues.html" class="lien-produit"><img src="img/vrai_image/figue.png" alt="" loading="lazy"><h3>Figues</h3></a>
   <p class="product-price">17,99 €</p><p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
   <a href="produit-figues.html" class="product-action">Voir le produit</a>
+  <button class="ajout-panier demo-button" type="button" disabled>Ajouter au panier</button>
 </article>
 <article class="carte-produit bleu">
   <a href="produit-abricot.html" class="lien-produit"><img src="img/vrai_image/abricot.png" alt="" loading="lazy"><h3>Abricot</h3></a>
   <p class="product-price">17,99 €</p><p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
   <a href="produit-abricot.html" class="product-action">Voir le produit</a>
+  <button class="ajout-panier demo-button" type="button" disabled>Ajouter au panier</button>
 </article>
 <article class="carte-produit bleu">
   <a href="produit-peches.html" class="lien-produit"><img src="img/vrai_image/peche.png" alt="" loading="lazy"><h3>Pêches</h3></a>
   <p class="product-price">17,99 €</p><p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
   <a href="produit-peches.html" class="product-action">Voir le produit</a>
+  <button class="ajout-panier demo-button" type="button" disabled>Ajouter au panier</button>
 </article></div></section>
 </main>
   <footer>

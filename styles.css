@@ -70,3 +70,22 @@ details.tri[open] .menu-tri { display: block; margin-top: 7px; }
   .produits-defilement { gap: 8px; flex-wrap: wrap; }
   .produits-defilement img { width: 55px; height: 55px; }
 }
+
+.breadcrumb a,
+.breadcrumb a:visited,
+.lien-produit,
+.lien-produit:visited {
+  color: #233920;
+}
+.breadcrumb a { text-underline-offset: .18em; }
+.category-grid .carte-produit { height: auto; }
+.demo-button:disabled { opacity: 1; cursor: default; }
+button.cart, button.btn-deconnexion { border: 0; font: inherit; }
+button.cart { background: transparent; }
+.carte-produit .ajout-panier { margin-top: 6px; }
+.ligne-achat { flex-wrap: wrap; gap: 12px; }
+#quantite { padding-inline: 20px; }
+
+@media (max-width: 600px) {
+  .header-right { display: flex; }
+}
