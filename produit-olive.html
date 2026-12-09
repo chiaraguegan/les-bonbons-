@@ -5,43 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Les Bon-bons, démonstration de la boutique de confiseries réalisée en BUT MMI.">
   <title>Olive · Les Bon-bons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/page_produit.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <a class="brand" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
-    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a></nav>
+  <header>
+    <div class="header-container">
+      <a class="logo" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
+      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="a-propos.html">À propos de nous</a><a href="contact.html">Contact</a></nav>
+      <div class="header-right"><span class="bonjour">Bonjour</span><a class="btn-deconnexion" href="catalogue.html">Voir le catalogue</a></div>
+    </div>
   </header>
-  <main id="contenu">
-<section class="section">
+
+<main id="contenu" class="page-produit">
   <p class="breadcrumb"><a href="catalogue.html">Catalogue</a> / <a href="nature-bien-etre.html">Nature &amp; Bien-être</a></p>
-  <div class="product-detail">
-    <img class="tone-violet" src="img/vrai_image/olive.png" alt="Olive">
-    <div><h1>Olive</h1><p class="product-price">17,99 €</p><p>Bonbon naturel aux saveurs douces et originales.</p><a class="button" href="nature-bien-etre.html">Voir la catégorie</a></div>
-  </div>
-  <section class="product-section"><h2>Dans la même catégorie</h2><div class="product-grid"><article class="product tone-violet">
-    <a href="produit-lavande.html">
-      <img src="img/vrai_image/lavande.png" alt="" loading="lazy">
-      <h3>Lavande</h3><span>17,99 €</span>
-    </a>
-  </article>
-<article class="product tone-violet">
-    <a href="produit-miel-de-provence.html">
-      <img src="img/vrai_image/miel_de_provence.png" alt="" loading="lazy">
-      <h3>Miel de Provence</h3><span>17,99 €</span>
-    </a>
-  </article>
-<article class="product tone-violet">
-    <a href="produit-fleur-d-oranger.html">
-      <img src="img/vrai_image/fleur_doranger.png" alt="" loading="lazy">
-      <h3>Fleur d&#39;oranger</h3><span>17,99 €</span>
-    </a>
-  </article></div></section>
-</section></main>
-  <footer class="site-footer">
-    <span>Les Bon-bons · Démonstration du projet BUT MMI</span>
-    <a href="https://chiaraguegan.github.io/portfolio_chiara_guegan_/">Portfolio de Chiara Guégan ↗</a>
+  <section class="bloc-produit violet"><div class="image-produit"><img src="img/vrai_image/olive.png" alt="Olive"></div>
+  <div class="infos-produit"><h1>Olive</h1><p>Bonbon naturel aux saveurs douces et originales.</p><p class="prix">17,99 €</p>
+  <a class="action" href="nature-bien-etre.html">Voir la catégorie</a></div></section>
+  <section class="suggestions"><h2>Craquez aussi pour</h2><div class="category-grid"><article class="carte-produit violet">
+  <a href="produit-lavande.html" class="lien-produit"><img src="img/vrai_image/lavande.png" alt="" loading="lazy"><h3>Lavande</h3></a>
+  <p class="product-price">17,99 €</p><p>Bonbon naturel aux saveurs douces et originales.</p>
+  <a href="produit-lavande.html" class="product-action">Voir le produit</a>
+</article>
+<article class="carte-produit violet">
+  <a href="produit-miel-de-provence.html" class="lien-produit"><img src="img/vrai_image/miel_de_provence.png" alt="" loading="lazy"><h3>Miel de Provence</h3></a>
+  <p class="product-price">17,99 €</p><p>Bonbon naturel aux saveurs douces et originales.</p>
+  <a href="produit-miel-de-provence.html" class="product-action">Voir le produit</a>
+</article>
+<article class="carte-produit violet">
+  <a href="produit-fleur-d-oranger.html" class="lien-produit"><img src="img/vrai_image/fleur_doranger.png" alt="" loading="lazy"><h3>Fleur d&#39;oranger</h3></a>
+  <p class="product-price">17,99 €</p><p>Bonbon naturel aux saveurs douces et originales.</p>
+  <a href="produit-fleur-d-oranger.html" class="product-action">Voir le produit</a>
+</article></div></section>
+</main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-colonne"><h3>Boutique</h3><a href="catalogue.html">Catalogue</a><a href="index.html#boutiques">Nos boutiques</a></div>
+      <div class="footer-colonne"><h3>À propos de nous</h3><a href="a-propos.html">Notre histoire</a><a href="contact.html">Contact</a></div>
+      <div class="footer-colonne"><h3>Projet BUT MMI</h3><a href="https://chiaraguegan.github.io/portfolio_chiara_guegan_/">Portfolio de Chiara Guégan ↗</a></div>
+    </div>
+    <p class="demo-label">Démo du catalogue · prix indicatifs</p>
   </footer>
 </body>
 </html>

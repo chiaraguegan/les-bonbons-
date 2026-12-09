@@ -5,18 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Les Bon-bons, démonstration de la boutique de confiseries réalisée en BUT MMI.">
   <title>À propos · Les Bon-bons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/page_a_propos.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <a class="brand" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
-    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a><a href="a-propos.html" aria-current="page">À propos</a><a href="contact.html">Contact</a></nav>
+  <header>
+    <div class="header-container">
+      <a class="logo" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
+      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a><a href="a-propos.html" aria-current="page">À propos de nous</a><a href="contact.html">Contact</a></nav>
+      <div class="header-right"><span class="bonjour">Bonjour</span><a class="btn-deconnexion" href="catalogue.html">Voir le catalogue</a></div>
+    </div>
   </header>
-  <main id="contenu">
-<section class="section about">
-  <div><h1>À propos de nous</h1>
-            
+  <main id="contenu" class="page-apropos">
+
+    <section class="bloc-apropos">
+
+        <div class="titre-apropos">
+            <h1>À propos de nous</h1>
+        </div>
+
+        <div class="texte-apropos">
+
             <p>
                 Depuis 2010, Les Bon-bons réinventent la confiserie en proposant des douceurs biologiques,
                 fabriquées en Provence à partir d'ingrédients soigneusement sélectionnés.
@@ -48,11 +62,17 @@
             </p>
 
         </div>
-  <img src="img/vrai_image/pub3.png" alt="Visuel de la marque Les Bon-bons">
-</section></main>
-  <footer class="site-footer">
-    <span>Les Bon-bons · Démonstration du projet BUT MMI</span>
-    <a href="https://chiaraguegan.github.io/portfolio_chiara_guegan_/">Portfolio de Chiara Guégan ↗</a>
+
+    </section>
+
+</main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-colonne"><h3>Boutique</h3><a href="catalogue.html">Catalogue</a><a href="index.html#boutiques">Nos boutiques</a></div>
+      <div class="footer-colonne"><h3>À propos de nous</h3><a href="a-propos.html">Notre histoire</a><a href="contact.html">Contact</a></div>
+      <div class="footer-colonne"><h3>Projet BUT MMI</h3><a href="https://chiaraguegan.github.io/portfolio_chiara_guegan_/">Portfolio de Chiara Guégan ↗</a></div>
+    </div>
+    <p class="demo-label">Démo du catalogue · prix indicatifs</p>
   </footer>
 </body>
 </html>

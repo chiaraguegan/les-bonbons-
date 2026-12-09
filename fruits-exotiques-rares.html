@@ -5,45 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Les Bon-bons, démonstration de la boutique de confiseries réalisée en BUT MMI.">
   <title>Fruits Exotiques &amp; Rares · Les Bon-bons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/catalogue.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <a class="brand" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
-    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a></nav>
+  <header>
+    <div class="header-container">
+      <a class="logo" href="index.html"><img src="img/vrai_image/logo.png" alt="Les Bon-bons"></a>
+      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="catalogue.html" aria-current="page">Catalogue</a><a href="a-propos.html">À propos de nous</a><a href="contact.html">Contact</a></nav>
+      <div class="header-right"><span class="bonjour">Bonjour</span><a class="btn-deconnexion" href="catalogue.html">Voir le catalogue</a></div>
+    </div>
   </header>
-  <main id="contenu">
-<section class="section"><h1>Fruits Exotiques &amp; Rares</h1><nav class="categories" aria-label="Catégories du catalogue">
-  <a href="catalogue.html">Tout le catalogue</a>
-  <a href="fruits-du-verger.html">Fruits du Verger</a><a href="fruits-exotiques-rares.html" aria-current="page">Fruits Exotiques &amp; Rares</a><a href="agrumes-de-provence.html">Agrumes de Provence</a><a href="traditions-gourmandes.html">Traditions Gourmandes</a><a href="nature-bien-etre.html">Nature &amp; Bien-être</a>
-</nav><div class="product-grid"><article class="product tone-rose">
-    <a href="produit-goji.html">
-      <img src="img/vrai_image/goji.png" alt="" loading="lazy">
-      <h3>Goji</h3><span>15,99 €</span>
-    </a>
-  </article>
-<article class="product tone-rose">
-    <a href="produit-kaki.html">
-      <img src="img/vrai_image/kaki.png" alt="" loading="lazy">
-      <h3>Kaki</h3><span>15,99 €</span>
-    </a>
-  </article>
-<article class="product tone-rose">
-    <a href="produit-grenade.html">
-      <img src="img/vrai_image/grenade.png" alt="" loading="lazy">
-      <h3>Grenade</h3><span>15,99 €</span>
-    </a>
-  </article>
-<article class="product tone-rose">
-    <a href="produit-pitaya.html">
-      <img src="img/vrai_image/pitaya.png" alt="" loading="lazy">
-      <h3>Pitaya</h3><span>15,99 €</span>
-    </a>
-  </article></div></section></main>
-  <footer class="site-footer">
-    <span>Les Bon-bons · Démonstration du projet BUT MMI</span>
-    <a href="https://chiaraguegan.github.io/portfolio_chiara_guegan_/">Portfolio de Chiara Guégan ↗</a>
+
+<main id="contenu" class="catalogue">
+  <img src="img/vrai_image/banniere.png" alt="Bannière Les Bon-bons" class="banniere-catalogue"><h1 class="catalog-title">Fruits Exotiques &amp; Rares</h1><details class="tri">
+  <summary id="btn-tri">Trier par catégorie</summary>
+  <div class="menu-tri">
+    <a href="catalogue.html">Tout le catalogue</a>
+    <a href="fruits-du-verger.html">Fruits du Verger</a><a href="fruits-exotiques-rares.html" aria-current="page">Fruits Exotiques &amp; Rares</a><a href="agrumes-de-provence.html">Agrumes de Provence</a><a href="traditions-gourmandes.html">Traditions Gourmandes</a><a href="nature-bien-etre.html">Nature &amp; Bien-être</a>
+  </div>
+</details><div class="category-grid"><article class="carte-produit rose">
+  <a href="produit-goji.html" class="lien-produit"><img src="img/vrai_image/goji.png" alt="" loading="lazy"><h3>Goji</h3></a>
+  <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
+  <a href="produit-goji.html" class="product-action">Voir le produit</a>
+</article>
+<article class="carte-produit rose">
+  <a href="produit-kaki.html" class="lien-produit"><img src="img/vrai_image/kaki.png" alt="" loading="lazy"><h3>Kaki</h3></a>
+  <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
+  <a href="produit-kaki.html" class="product-action">Voir le produit</a>
+</article>
+<article class="carte-produit rose">
+  <a href="produit-grenade.html" class="lien-produit"><img src="img/vrai_image/grenade.png" alt="" loading="lazy"><h3>Grenade</h3></a>
+  <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
+  <a href="produit-grenade.html" class="product-action">Voir le produit</a>
+</article>
+<article class="carte-produit rose">
+  <a href="produit-pitaya.html" class="lien-produit"><img src="img/vrai_image/pitaya.png" alt="" loading="lazy"><h3>Pitaya</h3></a>
+  <p class="product-price">15,99 €</p><p>Bonbon fruité aux saveurs originales et naturelles.</p>
+  <a href="produit-pitaya.html" class="product-action">Voir le produit</a>
+</article></div>
+</main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-colonne"><h3>Boutique</h3><a href="catalogue.html">Catalogue</a><a href="index.html#boutiques">Nos boutiques</a></div>
+      <div class="footer-colonne"><h3>À propos de nous</h3><a href="a-propos.html">Notre histoire</a><a href="contact.html">Contact</a></div>
+      <div class="footer-colonne"><h3>Projet BUT MMI</h3><a href="https://chiaraguegan.github.io/portfolio_chiara_guegan_/">Portfolio de Chiara Guégan ↗</a></div>
+    </div>
+    <p class="demo-label">Démo du catalogue · prix indicatifs</p>
   </footer>
 </body>
 </html>
